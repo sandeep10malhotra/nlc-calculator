@@ -1,0 +1,5 @@
+{
+  "name": "NLC Dynamic Calculator",
+  "description": "A fully dynamic Net Landed Cost (NLC) calculator with freight and warehouse logic, featuring real-time updates and variable assumptions.",
+  "requestFramePermissions": []
+}
